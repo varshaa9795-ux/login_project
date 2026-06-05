@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Data</title>
+</head>
+<body>
+    <div style="text-align: center; margin-top: 50px;">
+        <h2>Upload Your Excel File</h2>
+        
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+            <input type="file" name="excel_file" accept=".xlsx, .xls" required>
+            <br><br>
+            <button type="submit">Upload and Save</button>
+        </form>
+        
+        <br>
+        <p><a href="/upload-dashboard">Refresh Page</a></p>
+        <p><a href="/">Back to Login</a></p>
+    </div>
+</body>
+</html>
